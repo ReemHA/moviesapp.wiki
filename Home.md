@@ -20,6 +20,9 @@ By pressing any of the movies' poster a detail activity should be shown:
 After pressing the favorite button to the movie will be added to the favorite table and will be shown on the Favorite Activity
 ![](https://github.com/ReemHA/moviesapp/blob/master/Mockups/My%20Favourite%20Activity.png)
 
-If REMOVE FROM FAVORITE is pressed, the movie should be deleted from the Favorite table.
+If "REMOVE FROM FAVORITE" is pressed, the movie should be deleted from the Favorite table.
 ![](https://github.com/ReemHA/moviesapp/blob/master/Mockups/Adding%20to%20favorite.png)
 https://github.com/ReemHA/moviesapp/blob/master/Mockups/My%20Favourite%20Activity%202.png
+
+The tablet UI
+https://github.com/ReemHA/moviesapp/blob/master/Mockups/Tablet%20UI.png
