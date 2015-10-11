@@ -22,7 +22,7 @@ After pressing the favorite button to the movie will be added to the favorite ta
 
 If "REMOVE FROM FAVORITE" is pressed, the movie should be deleted from the Favorite table.
 ![](https://github.com/ReemHA/moviesapp/blob/master/Mockups/Adding%20to%20favorite.png)
-https://github.com/ReemHA/moviesapp/blob/master/Mockups/My%20Favourite%20Activity%202.png
+![](https://github.com/ReemHA/moviesapp/blob/master/Mockups/My%20Favourite%20Activity%202.png)
 
 The tablet UI
-https://github.com/ReemHA/moviesapp/blob/master/Mockups/Tablet%20UI.png
+![](https://github.com/ReemHA/moviesapp/blob/master/Mockups/Tablet%20UI.png)
